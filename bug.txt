@@ -1,1 +1,11 @@
 THis is the content for the bug branch
+
+
+
+new-bug changes has to be merged with main branch
+
+
+main -> bug_2
+resolve conflicts
+
+bug_2 -> main
